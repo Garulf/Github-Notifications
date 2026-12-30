@@ -1,1 +1,1 @@
-pyflowlauncher[all]==1.2.2
+pyflowlauncher[all]==1.3.0
